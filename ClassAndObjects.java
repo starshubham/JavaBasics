@@ -1,21 +1,23 @@
 class Calculator
 {
+    int num = 5;
     public int add(int n1, int n2)
     {
-        int r = n1 + n2;
-        return r;
+        return n1 + n2;
     }
 }
 public class ClassAndObjects
 {
     public static void main(String[] args)
     {
-        int num1 = 4;
-        int num2 = 5;
+        int data = 10;
 
-        Calculator Calc = new Calculator();
-        int result = Calc.add(num1, num2);
-
-        System.out.println(result);
+        Calculator obj = new Calculator();
+        Calculator obj1 = new Calculator();
+        int r1 = obj.add(3, 4);
+//        System.out.println(r1);
+        obj.num = 8;
+        System.out.println(obj.num);
+        System.out.println(obj1.num);
     }
 }
